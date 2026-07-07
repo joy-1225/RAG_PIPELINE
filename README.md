@@ -88,7 +88,7 @@ python -m venv .venv
 pip install -r requirements.txt
 
 # Add your Google Gemini API key
-# Edit backend/.env and replace the placeholder:
+# Copy backend/.env.example to backend/.env and replace the placeholder:
 # GOOGLE_API_KEY=your-key-here
 
 # Start the server
@@ -129,6 +129,7 @@ RAG_E2M/
 │   ├── main.py           # FastAPI app, 3 endpoints
 │   ├── rag.py            # RagStore: chunking, embedding, retrieval, chain
 │   ├── requirements.txt
+│   ├── .env.example      # Example environment file
 │   ├── .env              # GOOGLE_API_KEY (not committed)
 │   ├── storage/
 │   │   └── chroma_db/    # Persisted vector store (gitignored)
