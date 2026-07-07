@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+
+# LangChain — used only for splitter, retriever, and chain (not as an agent framework)
+langchain
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+
+# Vector store + embeddings
+chromadb
+google-generativeai
+
+# PDF parsing
+pypdf

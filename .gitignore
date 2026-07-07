@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment
+.env
+backend/.env
+
+# Chroma vector store (persisted locally, not committed)
+backend/storage/chroma_db/
+
+# Uploaded files (temp, not committed)
+backend/uploads/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Vite build output
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
